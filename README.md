@@ -59,3 +59,13 @@ Les scripts de `db/init/` ne s'exécutent que lorsque le volume de données est 
 docker compose down -v
 docker compose up -d
 ```
+
+## Environnement de développement
+
+Ce projet est développé avec Node.js et Express.
+La base de données utilisée est PostgreSQL.
+
+Outils de développement :
+- Git et GitHub
+- Docker et Docker Compose
+- Visual Studio Code
